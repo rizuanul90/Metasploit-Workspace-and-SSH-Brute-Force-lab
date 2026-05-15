@@ -23,8 +23,6 @@ Step 3. Now launch the msfconsole. Remember you can launch it with banner user
 
 ### Screenshots
 
-![Screenshot](./ssh_lab_images/page_1_img_1.png)
-
 ![Screenshot](./ssh_lab_images/page_1_img_2.png)
 
 ![Screenshot](./ssh_lab_images/page_1_img_3.png)
