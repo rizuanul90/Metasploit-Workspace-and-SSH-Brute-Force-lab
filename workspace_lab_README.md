@@ -20,8 +20,6 @@ status”. If you’re unable to input anything after checking the status, press
 
 ### Screenshots
 
-![Screenshot](./workspace_lab_images/page_1_img_1.png)
-
 ![Screenshot](./workspace_lab_images/page_1_img_2.png)
 
 ![Screenshot](./workspace_lab_images/page_1_img_3.png)
